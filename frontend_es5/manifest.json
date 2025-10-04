@@ -1,0 +1,8 @@
+{
+  "service-worker.js": "/frontend_es5/service-worker.8bcf73a76fce3c58.js",
+  "app.js": "/frontend_es5/app.2b890836a67b42dd.js",
+  "authorize.js": "/frontend_es5/authorize.25addd255c2a7002.js",
+  "onboarding.js": "/frontend_es5/onboarding.820bc2f8fc9fb45a.js",
+  "core.js": "/frontend_es5/core.ab6ff82d20b9afce.js",
+  "custom-panel.js": "/frontend_es5/custom-panel.396fa1e1333bbc40.js"
+}
